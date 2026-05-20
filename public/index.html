@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brainstorm — прокачай мозг за 15 минут</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>🧠 Brainstorm</h1>
+      <p class="tagline">15 минут логики — каждое утро.</p>
+      <div id="meta" class="meta"></div>
+    </header>
+
+    <section id="intro-screen">
+      <h2 id="day-title">Загружаем сегодняшнее задание…</h2>
+      <p id="day-intro"></p>
+      <button id="start-btn" class="primary">Начать</button>
+    </section>
+
+    <section id="puzzle-screen" class="hidden">
+      <div class="progress">
+        <span id="progress-text"></span>
+        <div class="progress-bar"><div id="progress-fill"></div></div>
+      </div>
+      <div class="puzzle">
+        <div class="puzzle-type" id="puzzle-type"></div>
+        <h2 id="puzzle-question"></h2>
+        <div class="answer-row">
+          <input id="answer-input" type="text" placeholder="Твой ответ…" autocomplete="off" />
+          <button id="submit-btn" class="primary">Ответить</button>
+        </div>
+        <div class="button-row">
+          <button id="hint-btn" class="ghost">Подсказка</button>
+          <button id="reveal-btn" class="ghost">Показать ответ</button>
+        </div>
+        <div id="hint-box" class="hint hidden"></div>
+        <div id="feedback" class="feedback hidden"></div>
+        <div id="explanation" class="explanation hidden"></div>
+        <button id="next-btn" class="primary hidden">Дальше →</button>
+      </div>
+    </section>
+
+    <section id="done-screen" class="hidden">
+      <h2>Готово 🎉</h2>
+      <p id="score-text"></p>
+      <p class="muted">Возвращайся завтра — будет новое задание.</p>
+      <button id="restart-btn" class="ghost">Пройти ещё раз</button>
+    </section>
+
+    <footer>
+      <small>Задачи на неделю — обновляются каждую среду.</small>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
